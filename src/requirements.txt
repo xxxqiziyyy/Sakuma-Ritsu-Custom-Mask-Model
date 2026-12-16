@@ -1,0 +1,8 @@
+numpy==2.3.5
+manifold3d==4.0.0
+trimesh==5.2.5
+scipy==1.18.1
+shapely==2.2.0
+embreex==4.4.0.post1
+Pillow==13.0.0
+lxml==6.1.1

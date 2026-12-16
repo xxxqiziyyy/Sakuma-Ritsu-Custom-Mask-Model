@@ -1,0 +1,13 @@
+
+*{box-sizing:border-box}body{margin:0;font:16px/1.75 "Microsoft YaHei","PingFang SC",sans-serif;color:#23283c;background:#f3f4f8}
+main{margin:auto;max-width:1120px;padding:24px}header,section{margin:0 0 20px;border-radius:20px;overflow:hidden;background:white;display:grid;grid-template-columns:1.06fr 1fr;align-items:center;break-inside:avoid}
+header{background:#202431;color:white}article{padding:34px 36px}header article{padding-right:0}h1,h2,h3,p{margin:0 0 13px}h1{font-size:clamp(35px,5vw,57px);line-height:1.24}h2{font-size:25px;letter-spacing:-.6px;line-height:1.38}h3{font-size:16px;margin-top:20px;margin-bottom:5px}
+img{max-width:100%;display:block}figure{margin:0;background:#34394d;align-self:stretch;display:flex;align-items:center;justify-content:center;overflow:hidden}
+figure.light{background:#dfe3ef}figure img{width:100%}small{display:block;letter-spacing:2px;color:#d60e61;font-weight:bold;margin-bottom:14px}header small{color:#ff75ae}
+a{color:#b81056;text-underline-offset:4px;text-decoration-thickness:1px}header p{color:#c0c7db}nav{display:flex;gap:9px;flex-wrap:wrap}
+nav a{padding:7px 13px;background:#3a4054;color:white;border-radius:99px;font-size:14px;text-decoration:none}nav a:first-child{background:#d20b5a}
+dl{margin:18px 0 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}dt{font-size:14px;color:#c0c7db}dd{font-size:20px;font-weight:700;margin:0}p:last-child{margin-bottom:0}
+li{margin-bottom:10px}ol{margin:0;padding-left:1.5em}li::marker{font-weight:700;color:#ce115c}footer{padding:4px 10px 24px;font-size:14px;color:#51596d}
+aside{padding:20px 26px;background:#fff1f6;border-radius:15px;margin-bottom:18px}aside b{color:#b00850}
+@media(max-width:760px){main{padding:12px}header,section{display:flex;flex-direction:column;align-items:stretch}article,header article{padding:24px}figure{order:2}header img{margin:0 auto;max-height:420px;object-fit:contain}dd{font-size:17px}}
+@media print{body{background:white;font-size:12px}main{padding:0}article,header article{padding:18px}header,section{border-radius:0;margin-bottom:12px;border:1px solid #d9ddea}header *{color:#23283c!important}nav{display:none}#assembly{break-before:page}img{max-height:360px;object-fit:contain}*{print-color-adjust:exact}}
